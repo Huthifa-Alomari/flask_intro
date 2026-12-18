@@ -8,3 +8,6 @@ dist/
 build/
 .DS_Store
 Thumbs.db
+
+# Local SQLite database (created automatically)
+instance/
